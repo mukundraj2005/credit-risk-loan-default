@@ -1,4 +1,6 @@
-data/raw/
+
+data/raw/*
+!data/raw/LCDataDictionary.xlsx
 data/processed/
 .venv/
 .ipynb_checkpoints/
